@@ -38,5 +38,5 @@ Dataset license: CC BY-SA 4.0.
 
 - Machine Learning: Completed
 - Model Evaluation: Completed
-- Streamlit Application: Planned
+- Streamlit Application: [BookWise_App](BookWise_App/README.md)
 - PowerPoint Presentation: Planned
