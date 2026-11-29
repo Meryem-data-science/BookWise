@@ -1,0 +1,128 @@
+{
+    "project": "BookWise",
+    "model": "Hybrid Final",
+    "evaluation_set": "Validation",
+    "test_evaluated": false,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "files": [
+        {
+            "File": "all_hybrid_results.csv",
+            "Size_Mio": 0.0034,
+            "SHA256": "7a85befefb1894be2ffdc7146f2122af7f8511136ab3605b0e80c1cda092bbb9"
+        },
+        {
+            "File": "book_train_counts.npy",
+            "Size_Mio": 0.0764,
+            "SHA256": "4134eb9cad99bd276a5c0d67919f95d7013720bd91173751d9833e47ddf8d83c"
+        },
+        {
+            "File": "books_final.parquet",
+            "Size_Mio": 9.7913,
+            "SHA256": "bb6586688749af1cd89fa8c1980ab7006d1001cfe218fbc961fe603029b8ed45"
+        },
+        {
+            "File": "cold_start_config.json",
+            "Size_Mio": 0.001,
+            "SHA256": "104d6b1681769c9f0857464a8430934919f56de50ea8082aac8173aa3af8e531"
+        },
+        {
+            "File": "cold_start_evaluation.csv",
+            "Size_Mio": 0.0004,
+            "SHA256": "ab6b1c509fe235ed652f635d894923680dcce03c29ec78855a0fab0a24a6704a"
+        },
+        {
+            "File": "cold_start_evaluation_users.npy",
+            "Size_Mio": 0.0153,
+            "SHA256": "433fe8a6035200dffa6249f490eaae7b638f3cba36354ba38564a9dea112fa71"
+        },
+        {
+            "File": "cold_start_tests.csv",
+            "Size_Mio": 0.0004,
+            "SHA256": "37a46d4d568d2653417b3eb85f502c7c5b9a18d123869ce23c8ab047e9589e23"
+        },
+        {
+            "File": "complete_ranking_comparison.csv",
+            "Size_Mio": 0.0022,
+            "SHA256": "9bf8178991fe068e3fdb68ebdc379e1730e5983819a63356ef17b49f7ddda3bd"
+        },
+        {
+            "File": "content_config.json",
+            "Size_Mio": 0.0008,
+            "SHA256": "8d8316d033e366169caa7e0913f0cce220101fd64dfc44627fb291282a129b92"
+        },
+        {
+            "File": "content_matrix.npz",
+            "Size_Mio": 3.6831,
+            "SHA256": "4d2aa09d28c55ee2991879a7d2dd6115020e856d970704213a26e7e9fc1e0d97"
+        },
+        {
+            "File": "evaluation_users.npy",
+            "Size_Mio": 0.0154,
+            "SHA256": "228b98e0adda8fab624d753089c9217eda29fb40f91e234d8c88a1dc3c0156c9"
+        },
+        {
+            "File": "feature_vectorizers.joblib",
+            "Size_Mio": 0.586,
+            "SHA256": "c21623def7623bf05e195ecb3c7922b35e9bd100bbde49b11504a9d8c8f69b34"
+        },
+        {
+            "File": "hybrid_final_config.json",
+            "Size_Mio": 0.0008,
+            "SHA256": "24a288c4925d911f71bcf73d7d13373368af527cf73eafb97c8af0463bc9febe"
+        },
+        {
+            "File": "hybrid_final_validation.csv",
+            "Size_Mio": 0.0001,
+            "SHA256": "59263fa506bbd032ea0186dde6bd85048e06d244dfc2b5e4975c1b949f709332"
+        },
+        {
+            "File": "hybrid_ranking_results.csv",
+            "Size_Mio": 0.0002,
+            "SHA256": "aa226d661acdec21dc58e8ca6d3c31fd34ea6c8c0f1204044ff1ec0400560de0"
+        },
+        {
+            "File": "hybrid_speed_results.csv",
+            "Size_Mio": 0.0001,
+            "SHA256": "5e6bc32cbc73318d9a84fe5f84ef504f4bf7161d8f0888df5c01f1d87f5709ab"
+        },
+        {
+            "File": "ids_mapping.npz",
+            "Size_Mio": 0.092,
+            "SHA256": "7292e7cb3a1e4bc9a0773f7e06c90c174a8a4bff37b28c4304b7bfda081b414c"
+        },
+        {
+            "File": "item_knn_graph.npz",
+            "Size_Mio": 1.0822,
+            "SHA256": "cbf5185fe31d19eb4c9756e3c9cc2791d2dc207ae6fe40181f91c3459ac00d44"
+        },
+        {
+            "File": "knn_config.json",
+            "Size_Mio": 0.0004,
+            "SHA256": "7a3298a5f87fcb2573efd04a2197940cf773a4302f8d37da23495bef88190b9c"
+        },
+        {
+            "File": "rating_comparison.csv",
+            "Size_Mio": 0.0004,
+            "SHA256": "9956af07336b61033e9c00a76d2d26ef22dec46bed51c0ff00486bcebd95b670"
+        },
+        {
+            "File": "reference_recommendations.json",
+            "Size_Mio": 0.0017,
+            "SHA256": "c0a4581bad53123748a9bcbb09376d2f6d0ed7a8306355f9e691b9d1271cf664"
+        },
+        {
+            "File": "train_matrix.npz",
+            "Size_Mio": 10.6485,
+            "SHA256": "05dabcfccfafe6c028458535d3ca48ecb1ada3514c53982573f130400b39873a"
+        },
+        {
+            "File": "user_means.npy",
+            "Size_Mio": 0.4077,
+            "SHA256": "341a3f134bbd4c051bd2f781a4be0f08d41cc55c8a685f6f5907614c3c3e7faa"
+        }
+    ]
+}

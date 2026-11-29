@@ -1,0 +1,25 @@
+﻿# Dossiers intermediaires
+/content_based/
+/hybrid/
+/models/
+/nmf/
+/predictions/
+/svd/
+
+# Fichiers Python temporaires
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Informations sensibles
+.env
+.env.*
+secrets.toml
+
+# Fichiers systeme
+Thumbs.db
+.DS_Store

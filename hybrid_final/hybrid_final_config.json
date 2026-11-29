@@ -1,0 +1,32 @@
+{
+    "model": "BookWise Hybrid",
+    "normalization": "minmax",
+    "weights": {
+        "User": 0.35,
+        "Content": 0.35,
+        "Item": 0.2,
+        "Popularity": 0.1,
+        "SVD": 0.0
+    },
+    "normalization_scope": "unseen_books",
+    "ranking_objective": "NDCG@10",
+    "exclude_seen_books": true,
+    "tie_breaking": [
+        "score_descending",
+        "popularity_descending",
+        "book_id_ascending"
+    ],
+    "n_users": 53424,
+    "n_books": 10000,
+    "evaluation_set": "Validation",
+    "evaluation_users": 2000,
+    "relevance_threshold": 4,
+    "metrics": {
+        "precision_at_10": 0.1139499999999983,
+        "recall_at_10": 0.14841288538817582,
+        "ndcg_at_10": 0.1603816803220945
+    },
+    "rating_prediction": false,
+    "cold_start_validated": true,
+    "seed": 42
+}

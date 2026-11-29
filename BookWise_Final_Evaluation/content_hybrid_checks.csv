@@ -1,0 +1,3 @@
+Model,Correct_count,No_duplicates,Valid_books,Seen_books_excluded
+Content-Based,True,True,True,True
+Hybrid,True,True,True,True

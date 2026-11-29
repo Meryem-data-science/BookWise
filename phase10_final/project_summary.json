@@ -1,0 +1,81 @@
+{
+    "project": "BookWise",
+    "description": "Système hybride de recommandation de livres",
+    "dataset": {
+        "name": "Goodbooks-10k",
+        "n_books": 10000,
+        "n_users": 53424,
+        "total_ratings": 5976479,
+        "train_ratings": 4781045,
+        "validation_ratings": 597717,
+        "test_ratings": 597717
+    },
+    "evaluation": {
+        "ranking_users": 2000,
+        "rating_interactions": 597717,
+        "relevance_threshold": 4,
+        "k_values": [
+            5,
+            10,
+            20
+        ],
+        "split_method": "Random per user",
+        "seed": 42
+    },
+    "best_rating_model": {
+        "name": "SVD Rating",
+        "RMSE": 0.809238456718054,
+        "MAE": 0.6238572653787913
+    },
+    "best_recommendation_model": {
+        "name": "Hybrid Final",
+        "normalization": "minmax",
+        "weights": {
+            "User": 0.35,
+            "Content": 0.35,
+            "Item": 0.2,
+            "Popularity": 0.1,
+            "SVD": 0.0
+        },
+        "selection_metric": "NDCG@10",
+        "selection_dataset": "Validation",
+        "test_results": [
+            {
+                "Model": "Hybrid Final",
+                "K": 5,
+                "Precision": 0.1549999999999979,
+                "Recall": 0.1053891102361688,
+                "NDCG": 0.1709525109725477
+            },
+            {
+                "Model": "Hybrid Final",
+                "K": 10,
+                "Precision": 0.1146499999999984,
+                "Recall": 0.1560756657558127,
+                "NDCG": 0.1637411819732536
+            },
+            {
+                "Model": "Hybrid Final",
+                "K": 20,
+                "Precision": 0.0831499999999998,
+                "Recall": 0.2232389758933874,
+                "NDCG": 0.193277216897099
+            }
+        ]
+    },
+    "cold_start": {
+        "without_preferences": "Popularity",
+        "with_preferences": "Content-Based",
+        "suggested_selected_books": 5
+    },
+    "application": {
+        "framework": "Streamlit",
+        "main_model": "Hybrid Final"
+    },
+    "status": {
+        "model_training_completed": true,
+        "optimization_completed": true,
+        "final_evaluation_completed": true,
+        "application_completed": false
+    }
+}

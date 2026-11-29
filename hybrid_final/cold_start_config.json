@@ -1,0 +1,42 @@
+{
+    "no_preferences": "popularity",
+    "selected_books": "content_based",
+    "selected_genres": "genre_matching",
+    "explicit_ratings": "weighted_content_profile",
+    "rating_weight_formula": "max(rating - 3, 0)",
+    "selected_book_weight": 1.0,
+    "combined_preferences": {
+        "content_weight": 0.5,
+        "genre_weight": 0.5
+    },
+    "missing_model_strategy": "proportional_weight_redistribution",
+    "exclude_selected_books": true,
+    "exclude_rated_books": true,
+    "available_genres": [
+        "adventure",
+        "biography",
+        "children",
+        "classics",
+        "comedy",
+        "contemporary",
+        "crime",
+        "drama",
+        "dystopia",
+        "fantasy",
+        "fiction",
+        "historical fiction",
+        "history",
+        "horror",
+        "mystery",
+        "non-fiction",
+        "philosophy",
+        "poetry",
+        "psychology",
+        "romance",
+        "science-fiction",
+        "thriller",
+        "young adult"
+    ],
+    "functional_tests_validated": true,
+    "hybrid_preservation_validated": true
+}

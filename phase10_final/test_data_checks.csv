@@ -1,0 +1,7 @@
+Verification,Valid
+Nombre de notes correct,True
+Absence de valeurs manquantes,True
+Absence de doublons,True
+Notes comprises entre 1 et 5,True
+Utilisateurs connus,True
+Livres connus,True

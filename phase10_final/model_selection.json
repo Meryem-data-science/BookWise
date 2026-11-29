@@ -1,0 +1,25 @@
+{
+    "main_recommender": "Hybrid Final",
+    "selection_dataset": "Validation",
+    "selection_metric": "NDCG@10",
+    "best_rating_model": "SVD Rating",
+    "final_evaluation_dataset": "Test",
+    "n_books": 10000,
+    "n_users": 53424,
+    "ranking_evaluation_users": 2000,
+    "rating_evaluation_interactions": 597717,
+    "relevance_threshold": 4,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "hybrid_weights": {
+        "User-Based": 0.35,
+        "Content-Based": 0.35,
+        "Item-Based": 0.2,
+        "Popularity": 0.1
+    },
+    "normalization": "minmax",
+    "seed": 42
+}

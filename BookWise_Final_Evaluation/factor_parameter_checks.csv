@@ -1,0 +1,5 @@
+Model,Correct_epoch,Correct_dimensions,Valid_parameters,Non_negative
+SVD Rating,True,True,True,Non applicable
+SVD Ranking,True,True,True,Non applicable
+NMF Rating,True,True,True,True
+NMF Ranking,True,True,True,True

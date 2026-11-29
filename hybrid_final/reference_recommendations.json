@@ -1,0 +1,101 @@
+[
+    {
+        "scenario": "known_user",
+        "parameters": {
+            "user_id": 1
+        },
+        "recommended_books": [
+            115,
+            66,
+            291,
+            177,
+            5,
+            3722,
+            32,
+            195,
+            172,
+            15
+        ]
+    },
+    {
+        "scenario": "cold_start_popularity",
+        "parameters": {},
+        "recommended_books": [
+            1,
+            2,
+            4,
+            3,
+            5,
+            17,
+            20,
+            18,
+            23,
+            7
+        ]
+    },
+    {
+        "scenario": "cold_start_books",
+        "parameters": {
+            "selected_books": [
+                1,
+                2,
+                3
+            ]
+        },
+        "recommended_books": [
+            17,
+            52,
+            49,
+            20,
+            24,
+            507,
+            23,
+            25,
+            27,
+            18
+        ]
+    },
+    {
+        "scenario": "cold_start_genres",
+        "parameters": {
+            "selected_genres": [
+                "Fantasy",
+                "Adventure"
+            ]
+        },
+        "recommended_books": [
+            1,
+            2,
+            17,
+            20,
+            18,
+            23,
+            7,
+            24,
+            25,
+            27
+        ]
+    },
+    {
+        "scenario": "cold_start_ratings",
+        "parameters": {
+            "ratings": {
+                "1": 5,
+                "2": 4,
+                "3": 1
+            }
+        },
+        "recommended_books": [
+            17,
+            20,
+            507,
+            2935,
+            1531,
+            3712,
+            3179,
+            4720,
+            25,
+            24
+        ]
+    }
+]

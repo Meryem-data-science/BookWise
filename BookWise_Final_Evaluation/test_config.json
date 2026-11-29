@@ -1,0 +1,29 @@
+{
+    "project": "BookWise",
+    "evaluation_set": "Test",
+    "training_set": "Train",
+    "n_test_ratings": 597717,
+    "n_books": 10000,
+    "n_users": 53424,
+    "eligible_users": 53223,
+    "evaluation_sample_size": 2000,
+    "relevance_threshold": 4,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "rating_metrics": [
+        "RMSE",
+        "MAE"
+    ],
+    "ranking_metrics": [
+        "Precision",
+        "Recall",
+        "NDCG"
+    ],
+    "exclude_train_books": true,
+    "hyperparameters_frozen": true,
+    "retraining": false,
+    "seed": 42
+}

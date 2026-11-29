@@ -1,0 +1,6 @@
+{
+    "user_based_validation_seconds": 1097.49,
+    "item_based_validation_seconds": 56.45,
+    "item_based_validation_coverage": 0.8353133673628155,
+    "benchmark_users": 200
+}

@@ -1,0 +1,23 @@
+{
+    "user_based": {
+        "method": "cosine",
+        "n_neighbors": 20,
+        "min_support": 3,
+        "alpha": 160
+    },
+    "item_based": {
+        "method": "centered",
+        "n_neighbors": 20,
+        "min_support": 3,
+        "alpha": 320
+    },
+    "global_mean": 3.9197010277041944,
+    "relevance_threshold": 4,
+    "evaluation_sample_size": 2000,
+    "seed": 42,
+    "k_values": [
+        5,
+        10,
+        20
+    ]
+}

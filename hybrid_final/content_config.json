@@ -1,0 +1,37 @@
+{
+    "model": "Content-Based Optimized",
+    "representation": "weighted_tfidf",
+    "similarity": "cosine",
+    "feature_order": [
+        "title",
+        "authors",
+        "genres",
+        "tags"
+    ],
+    "weights": {
+        "title": 0.1,
+        "authors": 0.4,
+        "genres": 0.2,
+        "tags": 0.3
+    },
+    "clean_tags": false,
+    "profile_method": "positive",
+    "profile_weight_formula": "max(rating - 3, 0)",
+    "normalization": "l2",
+    "min_positive_rating": 4,
+    "n_users": 53424,
+    "n_books": 10000,
+    "n_features": 27978,
+    "exclude_seen_books": true,
+    "cold_start_fallback": "popularity",
+    "cold_start_with_selection": "content_profile",
+    "rating_prediction": false,
+    "evaluation_set": "Validation",
+    "evaluation_sample_size": 2000,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "seed": 42
+}

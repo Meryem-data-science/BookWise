@@ -1,0 +1,13 @@
+{
+    "n_users": 53424,
+    "n_items": 10000,
+    "n_factors": 50,
+    "reg": 0.05,
+    "learning_rate": 0.0025,
+    "batch_size": 4096,
+    "rating_epoch": 6,
+    "ranking_epoch": 3,
+    "global_mean": 3.9197010277041944,
+    "optimizer": "SparseAdam",
+    "seed": 42
+}

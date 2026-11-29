@@ -1,0 +1,8 @@
+Scenario,Correct_count,No_duplicates,Valid_books,Seen_books_excluded
+Nouvel utilisateur sans préférence,True,True,True,True
+Préférences par genres,True,True,True,True
+Préférences par livres,True,True,True,True
+Préférences par notes,True,True,True,True
+Livres et genres préférés,True,True,True,True
+Utilisateur connu,True,True,True,True
+Utilisateur sans note positive,True,True,True,True

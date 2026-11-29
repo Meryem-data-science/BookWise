@@ -1,0 +1,18 @@
+{
+    "dataset": "Goodbooks-10k",
+    "n_users": 53424,
+    "n_items": 10000,
+    "train_interactions": 4781045,
+    "validation_interactions": 597717,
+    "evaluation_users": 2000,
+    "relevance_threshold": 4,
+    "k_values": [
+        5,
+        10,
+        20
+    ],
+    "seed": 42,
+    "evaluation_set": "Validation",
+    "best_rating_model": "SVD Rating",
+    "best_ranking_model": "User-Based KNN"
+}
